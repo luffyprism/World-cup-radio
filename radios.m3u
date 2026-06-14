@@ -1,0 +1,118 @@
+  #EXTM3U
+
+# ============== USA & UK & AUSTRALIA (ENGLISH) ==============
+
+#EXTINF:-1 group-title="USA - English",1460 KXNO
+https://stream.revma.ihrhls.com/zc921
+#EXTINF:-1 group-title="USA - English",Accion 930 AM
+https://stream.revma.ihrhls.com/zc3201/hls.m3u8
+#EXTINF:-1 group-title="United Kingdom - English",Talksport
+http://live.talksport.com/channel1m-es
+#EXTINF:-1 group-title="United Kingdom - English",Talksport (UK Only)
+https://radio.talksport.com/stream
+#EXTINF:-1 group-title="United Kingdom - English",Talksport 2
+http://radio.talksport.com/stream2?ref=rf
+#EXTINF:-1 group-title="United Kingdom - English",BBC - Radio 5 Live sports extra (UK Only)
+http://as-hls-uk-live.akamaized.net/pool_47700285/live/uk/bbc_radio_five_live_sports_extra/bbc_radio_five_live_sports_extra.isml/bbc_radio_five_live_sports_extra-audio%3d96000.norewind.m3u8
+#EXTINF:-1 group-title="United Kingdom - English",BBC - Radio 5 live (UK Only)
+http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d96000.norewind.m3u8
+#EXTINF:-1 group-title="Australia - English",SEN Sports
+http://13.54.221.214:8000/sen.mp3
+
+# ============== BRASIL & PORTUGAL (PORTUGUESE) ==============
+
+#EXTINF:-1 group-title="Brasil - Portuguese",BandNews FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC
+#EXTINF:-1 group-title="Brasil - Portuguese",Rádio Z FM SAO PAULO
+https://8294.brasilstream.com.br/stream
+#EXTINF:-1 group-title="Brasil - Portuguese",ABC FM 103.3 Porto Alegre
+https://streamabc.gruposinos.com.br:8443/radio
+#EXTINF:-1 group-title="Brasil - Portuguese",CBN Salvador 100.7
+https://sv1.audiostream.com.br/radio/8030/stream
+#EXTINF:-1 group-title="Brasil - Portuguese",Esportes Total
+https://s03.maxcast.com.br:8006/live
+#EXTINF:-1 group-title="Brasil - Portuguese",Rádio Bandeirantes 90.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC
+#EXTINF:-1 group-title="Brasil - Portuguese",Radio Energia 97 FM
+https://streaming.inweb.com.br/energia
+#EXTINF:-1 group-title="Brasil - Portuguese",Sintonia Esportiva
+https://stm3.voxhd.com.br:8154/stream
+#EXTINF:-1 group-title="Brasil - Portuguese",Rádio Transamérica 100.1 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac
+#EXTINF:-1 group-title="Brasil - Portuguese",Rádio Estádio Brasil
+https://stm5.painelcast.com:7556/stream
+#EXTINF:-1 group-title="Brasil - Portuguese",Jovem Pan BH
+https://8062.brasilstream.com.br/mp3
+#EXTINF:-1 group-title="Brasil - Portuguese",Rádio Itatiaia 95.7 FM
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 group-title="Brasil - Portuguese",Super Radio Tupi 96.5
+https://8923.brasilstream.com.br/stream
+#EXTINF:-1 group-title="Portugal - Portuguese",CM Rádio
+https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
+#EXTINF:-1 group-title="Portugal - Portuguese",GoloFM
+https://sp0.redeaudio.com/8154/stream
+
+# ============== GHANA (AKAN / TWI / ENGLISH) ==============
+
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Adom Fm
+https://mmg.streamguys1.com/AdomFM-mp3?key=9099965b0e49394af3be11b42a71f0faa90378311d2d85f5983495217e350f0a4636df5ecf5ea3f63e53cb9026d89102&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609841442537%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Agoo 96.9 FM
+https://agoofm-atunwadigital.streamguys1.com/agoofm
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Asaase Radio 99.5FM Accra
+http://stream.radiojar.com/cyg76xcvp0hvv
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Asempa Fm
+https://mmg.streamguys1.com/AsempaFM-mp3?key=23f81ad063fc94d769b3f56668d742562a0645bb7ba0f5633dbce7d73d151195adfd4a7b4b2afeeff7fb81cf4ef6e790&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609843961148%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",ATL FM 100.5MHz
+https://atlfm1005.radioca.st/stream?type=http&nocache=231
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",GBC Uniiq 95.7 FM
+https://mediagh.us:2000/stream/uniiqfm
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Hello Fm
+https://atunwadigital.streamguys1.com/hellofm
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Kastle FM
+https://stream.zeno.fm/evaq9ab4k0hvv
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Joy Fm
+https://mmg.streamguys1.com/JoyFM-mp3?key=8689cc761932e3151f94ddbdbfdf4aa0f4000234b5caeaaa179a2fc0d59a4be9b8b774c3653cb14d1fd76f5cbf80e482&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609840716923%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Nhyira 104.5 FM
+https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1
+#EXTINF:-1 group-title="Ghana - Akan / Twi / English",Obrempon Fm
+https://node-10.zeno.fm/qr6xwu5v44zuv?rj-ttl=5&rj-tok=AAABdyhUhlwA1VQOJp-Xu7rfSg
+
+# ============== SWITZERLAND & HAITI (FRENCH) ==============
+
+#EXTINF:-1 group-title="Switzerland - French",RTS Premiere
+https://stream.srg-ssr.ch/m/la-1ere/mp3_128
+#EXTINF:-1 group-title="Haiti - French",Radio Canal+ Haiti
+https://stream.zeno.fm/ks92qku9exquv
+#EXTINF:-1 group-title="Haiti - French",Radio Tele Eclair 100.5 FM
+https://stream.radiojar.com/2b0gs3cu4tzuv
+#EXTINF:-1 group-title="Haiti - French",Radio Tele Ginen 92.9 FM
+https://stream.zeno.fm/gp19hsnth54tv
+#EXTINF:-1 group-title="Haiti - French",Uni FM 102.7
+https://usa7.fastcast4u.com/proxy/zcalxczf?mp=/1
+#EXTINF:-1 group-title="Haiti - French",Radio Kiskeya
+https://stream.zeno.fm/g9rt79m32v5tv
+#EXTINF:-1 group-title="Haiti - French",Radi Macaya
+http://stream.zeno.fm/e7s1qpe5d4duv
+#EXTINF:-1 group-title="Haiti - French",Radio Haiti Tropical
+http://zafemradio.com:9934/
+
+# ============== OTHER COUNTRIES / FEWER STATIONS ==============
+
+#EXTINF:-1 group-title="Switzerland - German",Radio SRF 3
+https://stream.srg-ssr.ch/m/drs3/mp3_128
+#EXTINF:-1 group-title="Switzerland - Italian",RSI Rete Uno
+https://stream.srg-ssr.ch/m/reteuno/mp3_128
+#EXTINF:-1 group-title="Morocco - Arabic",Chada FM
+https://stream.bodkas.com/playlist?id=chadafmradio
+#EXTINF:-1 group-title="Morocco - Arabic",Radio Mars Marruecos
+https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
+#EXTINF:-1 group-title="Italy - Italian",Rai1 Sport
+https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S74167340/mmNY37FME5Zl/icecast
+#EXTINF:-1 group-title="Hungary - Hungarian",Nemzeti Sport Radio
+https://icast.connectmedia.hu/4656/mr11.aac
+#EXTINF:-1 group-title="Turkey - Turkish",TRT Radyo 1
+https://trt.radyotvonline.net/trt1
+#EXTINF:-1 group-title="Greece - Greek",ERA Sport 101.8
+https://radiostreaming.ert.gr/ert-erasport
+#EXTINF:-1 group-title="Norway - Norwegian",NRK Sport
+https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h
